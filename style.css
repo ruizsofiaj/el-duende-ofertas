@@ -5,26 +5,38 @@ body{
     min-height: 100vh;
     display: flex;
     justify-content: center;
-    align-items:center;
+    align-items: center;
     background:#FFFFFF;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+
+*,
+*::before,
+*::after{
+    box-sizing: inherit;
 }
 
 .pizzarra-digital-contenedor {
-    padding: 70px;
+    width: min(800px, calc(100vw - 40px));
+    aspect-ratio: 9 / 16;
+
+    padding: clamp(25px, 4vw, 70px);
+
     background-image: url(fondo-elduende.png);
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
+
     border-radius: 16px;
-    width: 700px;
-    aspect-ratio: 9/16;
     margin: 0 auto;
-    font-family: 'Segoe UI', sans-serif;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.5);
 }
 
 img {
-    width: 220px;
+    width: clamp(120px, 30%, 220px);
     height: auto;
     display: block;
     margin: 0 auto;
@@ -33,28 +45,20 @@ img {
 
 h1 {
     font-family: "Anton", sans-serif;
-    font-size: 95px;
-    padding: 5px 10px 5px 10px;
+    font-size: clamp(42px, 8vw, 95px);
     line-height: 1;
     text-align: center;
-    margin: 4px 0 0 0;
-    font-weight: 800;
-    font-style: normal;
-    color: #FFFFFF;
-    text-shadow: 2px 2px 4px #737373;
+    margin: 4px 0 0;
+    color:#FFFFFF;
+    text-shadow:2px 2px 4px #737373;
 }
 
 h2 {
-    font-family: "Oswald", sans-serif;
-    font-optical-sizing: auto;
-    font-style: normal;
-    font-size: 40px;
-    color: #FFFFFF;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin: 30px 0 0 0;
-    text-shadow: 2px 2px 4px #737373;
+    font-family:"Oswald",sans-serif;
+    font-size:clamp(20px,4vw,40px);
+    color:#FFFFFF;
+    margin:30px 0 0;
+    text-shadow:2px 2px 4px #737373;
 }
 
 .productos {
@@ -62,16 +66,23 @@ h2 {
 }
 
 .producto{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 14px 0;
-    color: #FFFFFF;
-    font-size: 30px;
-    font-family: "Nunito", sans-serif;
-    border-bottom: 1px dashed #FFFFFF;
-    padding-bottom: 4px;
-    text-shadow: 2px 2px 4px #737373;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin:14px 0;
+
+    font-size:clamp(18px,3.3vw,30px);
+
+    color:#FFFFFF;
+
+    border-bottom:1px dashed #FFFFFF;
+
+    padding-bottom:4px;
+
+    font-family:"Nunito", sans-serif;
+
+    text-shadow:2px 2px 4px #737373;
 }
 
 .precio{
@@ -92,7 +103,7 @@ h2 {
 
 .destacado h2 {
     margin: 10px 0 0 0;
-    font-size: 30px;
+    font-size: clamp(18px,3vw,30px);
     color: #FFFFFF;
     text-shadow: 2px 2px 4px #000000;
 }
@@ -100,7 +111,7 @@ h2 {
 .destacado h3 {
     margin: 0;
     font-family: "Anton", sans-serif;
-    font-size: 60px;
+    font-size:clamp(28px,6vw,60px);
     color: #FFFFFF;
     text-shadow: 2px 2px 4px #000000;
 }
@@ -108,7 +119,7 @@ h2 {
 .descripcion-combo {
     margin: 1px 0;
     font-family: "Nunito", sans-serif;
-    font-size: 25px;
+    font-size: clamp(16px,3vw,25px);
     color: #FFFFFF;
     text-shadow: 2px 2px 4px #000000;
 }
@@ -116,7 +127,7 @@ h2 {
 .precio-combo{
     margin: 0;
     font-family: "Oswald", sans-serif;
-    font-size: 50px;
+    font-size: clamp(28px,5vw,50px);
     color: #FFFFFF;
     font-weight: bold;
     text-shadow: 2px 2px 4px #000000;
@@ -126,7 +137,7 @@ h2 {
     margin-top: 50px;
     text-align: center;
     font-family: "Nunito", sans-serif;
-    font-size: 12px;
+    font-size: clamp(9px,1.5vw,12px);
     color: rgba(255,255,255,0.45);
     letter-spacing: 1px;
 }
